@@ -1,0 +1,109 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  overflow: hidden;
+}
+
+.sleep-zzz-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 80;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.sleep-zzz {
+  position: absolute;
+  left: 0;
+  top: 0;
+  margin: 0;
+  line-height: 1;
+  font-family: var(--app-font);
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  color: rgba(244, 228, 255, 0.96);
+  text-shadow:
+    0 0 10px rgba(196, 150, 255, 0.55),
+    0 1px 0 rgba(72, 36, 108, 0.4);
+  pointer-events: none;
+  user-select: none;
+  will-change: transform, opacity;
+}
+
+body{
+  pointer-events: none;
+}
+
+#vtuber-canvas {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  display: block;
+  /* pointer-events: auto; /* canvas is clickable */
+  /* touch-action: none; allow mouse events */
+}
+
+.aikomate-speech-captions {
+  position: fixed;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: stretch;
+  padding: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.28s ease;
+  --aikomate-caption-scale: 1;
+}
+
+.aikomate-speech-captions__drag-handle {
+  align-self: center;
+  width: 56px;
+  height: 10px;
+  margin: 0 0 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.34);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+  pointer-events: auto;
+  cursor: grab;
+  touch-action: none;
+}
+
+.aikomate-speech-captions.is-dragging .aikomate-speech-captions__drag-handle {
+  cursor: grabbing;
+}
+
+.aikomate-speech-captions.is-visible {
+  opacity: 1;
+}
+
+.aikomate-speech-captions.hidden {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.aikomate-speech-captions__text {
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  font-family: var(--app-font);
+  font-size: calc(clamp(0.95rem, 2vw, 1.45rem) * var(--aikomate-caption-scale, 1));
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #ffffff;
+  -webkit-text-stroke: 0.09em #000000;
+  paint-order: stroke fill;
+  text-shadow:
+    0.05em 0.05em 0 #000000,
+    -0.05em 0.05em 0 #000000,
+    0.05em -0.05em 0 #000000,
+    -0.05em -0.05em 0 #000000,
+    0 0.1em 0 #000000,
+    0 -0.05em 0 #000000;
+  word-break: break-word;
+}

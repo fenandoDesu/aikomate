@@ -1,0 +1,38 @@
+{
+  "name": "aikomate-open-source",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm run build && electron .",
+    "dev": "npm start",
+    "build": "vite build",
+    "test:security": "node --test electron/security/*.test.mjs",
+    "lint": "node scripts/lint-source.mjs",
+    "package": "npm run build && node scripts/package-app.mjs"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "description": "Local AI desktop companions, without accounts or hosted services.",
+  "devDependencies": {
+    "electron": "^45.2.1",
+    "vite": "^8.3.5",
+    "eslint": "^10.14.0",
+    "globals": "^17.13.0",
+    "@electron/packager": "^20.3.0"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "^3.4.4",
+    "@pixiv/three-vrm-animation": "^3.4.4",
+    "three": "^0.180.0"
+  },
+  "engines": {
+    "node": "^22.13.0 || >=24"
+  },
+  "productName": "AikoMate Open Source",
+  "overrides": {
+    "minimatch": "^11.0.1",
+    "glob": "^14.0.2"
+  }
+}

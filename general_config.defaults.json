@@ -1,0 +1,81 @@
+{
+  "name": "AikoMate",
+  "userName": "User",
+  "language": "en",
+  "languageUserSet": false,
+  "visionTriggers": "look at my screen|my screen|look over here",
+  "currentPersonality": "",
+  "pauseConversation": true,
+  "disableProactiveMessages": true,
+  "proactiveMessagesUserSet": false,
+  "brightness": -0.1,
+  "shadowStrength": 0.52,
+  "voiceLanguage": "en",
+  "dragMode": "window",
+  "quality": 3,
+  "performance": 3,
+  "desktopVision": false,
+  "smartVision": false,
+  "snippingMode": false,
+  "intimacy": 1,
+  "avatarStats": {
+    "hunger": 80,
+    "thirst": 80,
+    "energy": 80,
+    "lastUpdatedAt": null
+  },
+  "inputDevice": "",
+  "inputDeviceId": "",
+  "inputDevicePyIndex": null,
+  "micSource": "python",
+  "voiceInputMode": "local",
+  "whisperModel": "tiny",
+  "computeDevice": "gpu",
+  "aiMode": "local",
+  "aiModeUserSet": true,
+  "provider": "ollama",
+  "ollama": {
+    "base_url": "http://localhost:11434",
+    "model": ""
+  },
+  "lmstudio": {
+    "base_url": "http://127.0.0.1:1234/v1",
+    "model": ""
+  },
+  "tts": {
+    "engine": "none",
+    "kokoro": {
+      "voice": "af_heart",
+      "speed": 1,
+      "language": "en"
+    },
+    "pocket": {
+      "voice": "alba",
+      "language": "en"
+    }
+  },
+  "thighSkirtAssist": {
+    "enabled": true,
+    "drape": true,
+    "activationDeg": 95,
+    "fullInfluenceDeg": 95,
+    "follow": 0.1,
+    "maxDeg": 41,
+    "flipLiftSign": false
+  },
+  "thighSkirtAssistPresetVersion": 2,
+  "screenSharing": {
+    "enabled": false,
+    "backend": "lmstudio",
+    "sourceId": "",
+    "sourceType": "screen",
+    "fps": 2,
+    "jpegQuality": 80,
+    "maxWidth": 1280,
+    "minInferenceIntervalMs": 1000,
+    "frameChangeThreshold": 0.05,
+    "model": ""
+  },
+  "avatars": [],
+  "focusedAvatarId": null
+}

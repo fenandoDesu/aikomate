@@ -1,0 +1,7 @@
+-r requirements.txt
+numpy>=2,<3
+pygame-ce>=2.5,<3
+kokoro>=0.9,<1
+pocket-tts>=2,<3
+scipy>=1.15,<2
+faster-whisper>=1.2,<2

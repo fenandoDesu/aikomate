@@ -1,0 +1,3 @@
+/* System font fallback shared by the local interface and captions. */
+:root { --app-font: Inter, system-ui, -apple-system, sans-serif; }
+body, button, input, select, textarea, summary, pre, code { font-family: var(--app-font); }
