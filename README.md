@@ -2,15 +2,14 @@
   <img src="docs/assets/logo.png" width="320" alt="AikoMate">
 </p>
 
-<h1 align="center">A little company. Right on your desktop.</h1>
+<h1 align="center">AikoMate Open Source — Desktop AI Companions</h1>
 
 <p align="center">
-  <strong>AikoMate Open Source</strong><br>
-  Your characters, your local models, your own little corner of the desktop.
+  Bring your own VRM avatars to your desktop. Chat locally with Ollama or LM Studio and give your AI companions an optional voice.
 </p>
 
 <p align="center">
-  <a href="#meet-your-desktop-companion">Explore</a> ·
+  <a href="#what-you-can-do">Explore</a> ·
   <a href="#get-started">Get started</a> ·
   <a href="https://github.com/fenandoDesu/aikomate/archive/refs/heads/main.zip">Source ZIP</a> ·
   <a href="CONTRIBUTING.md">Contribute</a> ·
@@ -22,11 +21,11 @@
   <br><sub>AikoMate character artwork. The open-source edition has its own focused local interface.</sub>
 </p>
 
-## Meet your desktop companion
+## What you can do
 
 Bring a VRM character onto your desktop, move them around, and start a conversation with a model running on your computer. Add a voice, or invite a few more characters into a group reply.
 
-This is the independent **local-only edition** of AikoMate. It uses Ollama or LM Studio and keeps settings, imported avatars and conversation histories in its own local profile. No AikoMate account or credits are required.
+AikoMate Open Source is the **local-only desktop AI companion** edition of AikoMate. Your settings, imported avatars, and conversation history stay on your computer.
 
 | Make it yours | Keep it local |
 | --- | --- |
@@ -74,7 +73,7 @@ The launcher detects `myenv` automatically. Set `AIKOMATE_PYTHON` if you use a d
 
 </details>
 
-### 2. Connect a local model
+### 2. Connect Ollama or LM Studio
 
 Open **Local AI & character settings**, choose your provider, enter its local URL and an installed model name, then save.
 
@@ -85,11 +84,11 @@ Open **Local AI & character settings**, choose your provider, enter its local UR
 
 Only HTTP loopback endpoints are accepted. Model requests bypass environment proxies and redirects. Ollama models must appear in the local model list and use local weights. For Ollama’s own local-only setting, see the [Ollama setup guide](https://docs.ollama.com/faq#how-do-i-disable-ollamas-cloud-features).
 
-### 3. Choose your companion
+### 3. Import a VRM avatar
 
 The desktop scene starts empty. Use **Import VRM** whenever you want to add a character from a local file. You can use text chat before adding a character.
 
-## Add a voice
+## Local voice and microphone input
 
 Text chat works with the minimal installation. To enable local speech and microphone transcription:
 
